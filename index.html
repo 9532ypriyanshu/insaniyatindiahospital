@@ -1,0 +1,1118 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insaniyat India Hospital | Lucknow</title>
+    <meta name="description" content="Insaniyat India Hospital, Lucknow - compassionate, affordable multi-speciality healthcare with 24x7 emergency support.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        medical: '#0369a1',
+                        medicaldark: '#075985',
+                        medicallight: '#38bdf8',
+                        teal: '#14b8a6',
+                        tealdark: '#0d9488',
+                        navyink: '#0c2340',
+                        navydeep: '#081a30',
+                        softblue: '#e0f2fe',
+                        softteal: '#ccfbf1'
+                    },
+                    fontFamily: {
+                        pop: ['Poppins', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; overflow-x: hidden; }
+        h1,h2,h3,h4,h5,h6 { font-family: 'Poppins', sans-serif; }
+        .page { display: none; animation: fadeUp .5s cubic-bezier(.22,.68,0,1.1); }
+        .page.active { display: block; }
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes slideInLeft { from { opacity: 0; transform: translateX(-40px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes slideInRight { from { opacity: 0; transform: translateX(40px); } to { opacity: 1; transform: translateX(0); } }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+        @keyframes scaleIn { from { opacity: 0; transform: scale(0.8); } to { opacity: 1; transform: scale(1); } }
+        @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .animate-slide-left { animation: slideInLeft .7s ease forwards; }
+        .animate-slide-right { animation: slideInRight .7s ease forwards; }
+        .animate-scale { animation: scaleIn .6s ease forwards; }
+        .hero-overlay { background: linear-gradient(135deg, rgba(3,105,161,.97) 0%, rgba(7,89,133,.92) 40%, rgba(20,184,166,.80) 100%); }
+        .hero-pattern { background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,.05) 1px, transparent 1px), radial-gradient(circle at 80% 20%, rgba(255,255,255,.03) 1px, transparent 1px); background-size: 60px 60px, 40px 40px; }
+        .card-hover { transition: transform .35s cubic-bezier(.22,.68,0,1.1), box-shadow .35s ease; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 25px 50px -12px rgba(3,105,161,.25); }
+        .nav-link { position: relative; cursor: pointer; transition: color .3s; }
+        .nav-link:after { content: ""; position: absolute; left: 0; bottom: -6px; width: 0; height: 3px; background: linear-gradient(90deg, #14b8a6, #38bdf8); border-radius: 2px; transition: width .3s cubic-bezier(.22,.68,0,1.1); }
+        .nav-link:hover:after, .active-nav:after { width: 100%; }
+        .nav-link:hover { color: #14b8a6; }
+        .active-nav { color: #14b8a6; }
+        .pulse { animation: pulse 1.8s infinite; }
+        @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(220,38,38,.55); } 70% { box-shadow: 0 0 0 14px rgba(220,38,38,0); } 100% { box-shadow: 0 0 0 0 rgba(220,38,38,0); } }
+        .pulse-teal { animation: pulseTeal 2s infinite; }
+        @keyframes pulseTeal { 0% { box-shadow: 0 0 0 0 rgba(20,184,166,.4); } 70% { box-shadow: 0 0 0 12px rgba(20,184,166,0); } 100% { box-shadow: 0 0 0 0 rgba(20,184,166,0); } }
+        .ticker { overflow: hidden; white-space: nowrap; }
+        .ticker-content { display: inline-block; padding-left: 100%; animation: ticker 30s linear infinite; }
+        .ticker-content:hover { animation-play-state: paused; }
+        @keyframes ticker { to { transform: translateX(-100%); } }
+        .input-style { width: 100%; border: 2px solid #e2e8f0; border-radius: .75rem; padding: .85rem 1.1rem; outline: none; transition: all .3s; font-size: .95rem; }
+        .input-style:focus { border-color: #14b8a6; box-shadow: 0 0 0 4px rgba(20,184,166,.12); }
+        .gradient-text { background: linear-gradient(135deg, #14b8a6, #38bdf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .glass-card { background: rgba(255,255,255,.08); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.15); }
+        .section-divider { width: 60px; height: 4px; background: linear-gradient(90deg, #14b8a6, #38bdf8); border-radius: 2px; }
+        .offer-badge { background: linear-gradient(135deg, #fbbf24, #f59e0b); animation: float 2.5s ease-in-out infinite; }
+        .gallery-item { transition: transform .4s ease, box-shadow .4s ease; overflow: hidden; }
+        .gallery-item:hover { transform: scale(1.03); box-shadow: 0 20px 40px -10px rgba(0,0,0,.2); }
+        .gallery-item img { transition: transform .6s ease; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .counter-num { font-variant-numeric: tabular-nums; }
+        .whatsapp-float { animation: float 3s ease-in-out infinite; }
+        .ribbon { position: absolute; top: 16px; left: -8px; background: linear-gradient(135deg, #dc2626, #b91c1c); color: white; padding: 4px 16px 4px 12px; font-size: 12px; font-weight: 700; clip-path: polygon(0 0, 100% 0, 95% 50%, 100% 100%, 0 100%); }
+        .btn-primary { background: linear-gradient(135deg, #0369a1, #075985); transition: all .3s; position: relative; overflow: hidden; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(3,105,161,.4); }
+        .btn-primary::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.15), transparent); transition: left .5s; }
+        .btn-primary:hover::after { left: 100%; }
+        .btn-teal { background: linear-gradient(135deg, #14b8a6, #0d9488); transition: all .3s; position: relative; overflow: hidden; }
+        .btn-teal:hover { transform: translateY(-2px); box-shadow: 0 10px 25px -5px rgba(20,184,166,.4); }
+        .btn-teal::after { content: ''; position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.15), transparent); transition: left .5s; }
+        .btn-teal:hover::after { left: 100%; }
+        .stat-card { position: relative; overflow: hidden; }
+        .stat-card::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: radial-gradient(circle, rgba(255,255,255,.1) 0%, transparent 60%); opacity: 0; transition: opacity .4s; }
+        .stat-card:hover::before { opacity: 1; }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f5f9; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(#14b8a6, #0369a1); border-radius: 4px; }
+        .lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.9); z-index: 9999; justify-content: center; align-items: center; padding: 2rem; }
+        .lightbox.active { display: flex; }
+        @media (max-width: 768px) { .hero-overlay h2 { font-size: 2rem !important; } }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-700">
+
+<!-- Top Social & Info Bar -->
+<div class="bg-navydeep text-white text-xs py-2 hidden md:block">
+    <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+        <div class="flex items-center gap-4">
+            <span class="text-white/60"><i class="fa-solid fa-envelope mr-1"></i> icare@insaniyatindia.com</span>
+            <span class="text-white/60"><i class="fa-solid fa-clock mr-1"></i> OPD: 9:00 AM - 9:00 PM</span>
+        </div>
+        <div class="flex items-center gap-3">
+            <span class="text-white/60 mr-2">Follow Us:</span>
+            <a href="https://www.facebook.com/kudrat.khan.75286" class="w-7 h-7 rounded-full bg-white/10 hover:bg-teal flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-xs"></i></a>
+            <a href="https://www.instagram.com/kudratkhansocialworker?utm_source=ig_web_button_share_sheet&gwpx=ZDNlZDc0MzIxNw==" class="w-7 h-7 rounded-full bg-white/10 hover:bg-pink-500 flex items-center justify-center transition"><i class="fa-brands fa-instagram text-xs"></i></a>
+            <!-- <a href="#" class="w-7 h-7 rounded-full bg-white/10 hover:bg-blue-500 flex items-center justify-center transition"><i class="fa-brands fa-twitter text-xs"></i></a> -->
+            <!-- <a href="#" class="w-7 h-7 rounded-full bg-white/10 hover:bg-red-600 flex items-center justify-center transition"><i class="fa-brands fa-youtube text-xs"></i></a> -->
+            <a href="https://wa.me/919621670470" target="_blank" class="w-7 h-7 rounded-full bg-white/10 hover:bg-green-600 flex items-center justify-center transition"><i class="fa-brands fa-whatsapp text-xs"></i></a>
+            <!-- <a href="#" class="w-7 h-7 rounded-full bg-white/10 hover:bg-blue-700 flex items-center justify-center transition"><i class="fa-brands fa-linkedin-in text-xs"></i></a> -->
+        </div>
+    </div>
+</div>
+
+<!-- Emergency Top Bar -->
+<div class="bg-gradient-to-r from-red-600 via-red-500 to-red-600 text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2.5 flex flex-wrap justify-between items-center gap-2">
+        <div class="flex items-center gap-2 font-semibold">
+            <span class="w-2.5 h-2.5 bg-white rounded-full pulse"></span>
+            <span>24x7 Emergency:</span>
+            <a href="tel:+916392097090" class="underline hover:text-yellow-200 font-bold">+91 6392097090</a>
+            <span class="mx-2 hidden sm:inline">|</span>
+            <a href="tel:+919621670470" class="underline hover:text-yellow-200 hidden sm:inline">+91 9621670470</a>
+        </div>
+        <div class="hidden sm:flex gap-4 text-xs font-medium">
+            <span class="flex items-center gap-1"><i class="fa-solid fa-heart-pulse text-yellow-300"></i> ICU</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-baby text-yellow-300"></i> NICU</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-droplet text-yellow-300"></i> Dialysis</span>
+            <span class="flex items-center gap-1"><i class="fa-solid fa-lungs text-yellow-300"></i> Ventilator</span>
+        </div>
+    </div>
+</div>
+
+<!-- Header -->
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-xl shadow-lg shadow-slate-200/50 border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="#" onclick="showPage('home');return false;" class="flex items-center gap-3 group">
+            <div class="w-12 h-12 shrink-0 bg-gradient-to-br from-medical to-teal rounded-2xl flex items-center justify-center shadow-lg text-white group-hover:scale-110 transition-transform">
+                <i class="fa-solid fa-plus text-xl"></i>
+            </div>
+            <div>
+                <h1 class="font-bold text-lg sm:text-xl leading-none text-navyink">Insaniyat <span class="gradient-text">India</span> Hospital</h1>
+                <p class="text-[10px] sm:text-[11px] text-teal font-semibold mt-1 tracking-wide">Aapke apne shehar Lucknow me ab swasthya sewaye hui aasan aur kifayati,</p>
+            </div>
+        </a>
+        <nav class="hidden lg:flex items-center gap-8 text-[15px] font-semibold text-navyink">
+            <a class="nav-link active-nav" data-nav="home" onclick="showPage('home')">Home</a>
+            <a class="nav-link" data-nav="about" onclick="showPage('about')">About Us</a>
+            <a class="nav-link" data-nav="services" onclick="showPage('services')">Services</a>
+            <a class="nav-link" data-nav="doctors" onclick="showPage('doctors')">Doctors</a>
+            <a class="nav-link" data-nav="gallery" onclick="showPage('gallery')">Gallery</a>
+            <a class="nav-link" data-nav="contact" onclick="showPage('contact')">Contact Us</a>
+        </nav>
+        <div class="flex items-center gap-3">
+            <a href="tel:+919621670470" class="hidden md:inline-flex items-center gap-2 btn-primary text-white px-5 py-2.5 rounded-xl text-sm font-bold">
+                <i class="fa-solid fa-phone-volume"></i> Book Appointment
+            </a>
+            <button class="lg:hidden text-navyink text-2xl p-2" onclick="toggleMenu()" aria-label="Toggle navigation">
+                <i id="menuIcon" class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t bg-white px-4 py-4 shadow-xl">
+        <div class="flex flex-col font-semibold text-navyink">
+            <a onclick="showPage('home')" class="py-3.5 border-b cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-house w-5 text-teal"></i> Home</a>
+            <a onclick="showPage('about')" class="py-3.5 border-b cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-info-circle w-5 text-teal"></i> About Us</a>
+            <a onclick="showPage('services')" class="py-3.5 border-b cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-stethoscope w-5 text-teal"></i> Services</a>
+            <a onclick="showPage('doctors')" class="py-3.5 border-b cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-user-doctor w-5 text-teal"></i> Doctors</a>
+            <a onclick="showPage('gallery')" class="py-3.5 border-b cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-images w-5 text-teal"></i> Gallery</a>
+            <a onclick="showPage('contact')" class="py-3.5 cursor-pointer hover:text-teal transition flex items-center gap-3"><i class="fa-solid fa-phone w-5 text-teal"></i> Contact Us</a>
+            <a href="tel:+919621670470" class="mt-3 text-center btn-primary text-white py-3.5 rounded-xl flex items-center justify-center gap-2"><i class="fa-solid fa-phone"></i> Call for Appointment</a>
+        </div>
+    </div>
+</header>
+
+<!-- Ticker -->
+<div class="bg-navyink text-white text-sm py-2.5 ticker">
+    <div class="ticker-content">
+        <i class="fa-solid fa-star text-yellow-400 mx-2"></i> निशुल्क OPD Offer — Free Consultation Available &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-heart-pulse text-teal mx-2"></i> ICU & NICU Available 24x7 &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-lungs text-teal mx-2"></i> Ventilator Support &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-droplet text-teal mx-2"></i> Dialysis Unit &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-ambulance text-teal mx-2"></i> 24x7 Emergency & Ambulance &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-user-doctor text-teal mx-2"></i> Expert Multi-Speciality Doctors &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-microscope text-teal mx-2"></i> Modern Diagnostics & Pathology &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-star text-yellow-400 mx-2"></i> निशुल्क OPD Offer — Free Consultation Available &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-hospital text-teal mx-2"></i> 50+ Beds & Advanced Operation Theatre &nbsp;&nbsp;•&nbsp;&nbsp;
+        <i class="fa-solid fa-hand-holding-medical text-teal mx-2"></i> Affordable & Transparent Treatment
+    </div>
+</div>
+
+<main>
+    <!-- ==================== HOME PAGE ==================== -->
+    <section id="home" class="page active">
+        <!-- Hero -->
+        <div class="relative overflow-hidden min-h-[90vh] flex items-center">
+            <img src="https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1800&q=85" alt="Modern hospital care" class="absolute inset-0 w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+            <div class="absolute inset-0 hero-pattern"></div>
+            <!-- Floating Elements -->
+            <div class="absolute top-20 right-10 w-20 h-20 rounded-full bg-teal/20 animate-float hidden lg:block"></div>
+            <div class="absolute bottom-32 left-16 w-14 h-14 rounded-full bg-white/10 animate-float hidden lg:block" style="animation-delay: 1s;"></div>
+            <div class="absolute top-40 left-1/4 w-8 h-8 rounded-full bg-yellow-400/20 animate-float hidden lg:block" style="animation-delay: 2s;"></div>
+            
+            <div class="relative max-w-7xl mx-auto px-4 py-20 md:py-28 text-white w-full">
+                <!-- OPD Offer Badge -->
+                <div class="offer-badge inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-navyink font-bold text-sm shadow-xl mb-6">
+                    <i class="fa-solid fa-gift text-red-600"></i>
+                    <span>🎉 निशुल्क OPD — Free Consultation Offer Live!</span>
+                </div>
+                <div class="flex items-center gap-2 bg-white/15 border border-white/25 backdrop-blur-md px-4 py-2 rounded-full text-sm mb-6 w-fit">
+                    <i class="fa-solid fa-star text-yellow-300"></i>
+                    <span>Trusted by 10,000+ families across Lucknow</span>
+                </div>
+                <h2 class="font-extrabold text-4xl md:text-6xl lg:text-7xl leading-tight max-w-4xl">
+                    <span class="text-teal-200">निशुल्क OPD</span> Offer —<br>
+                    <span class="text-white">Quality Care</span> You Can <span class="text-yellow-300">Afford</span>
+                </h2>
+                <p class="mt-6 text-lg md:text-xl max-w-2xl text-white/85 leading-relaxed">
+                    आपके अपने शहर Lucknow में, advanced treatment, experienced specialists और इंसानियत भरी care — अब हुई और भी आसान और किफायती।
+                </p>
+                <div class="flex flex-wrap gap-4 mt-10">
+                    <a href="https://wa.me/919621670470?text=Hello%20Insaniyat%20India%20Hospital%2C%20I%20want%20to%20know%20about%20the%20Nishulk%20OPD%20offer." target="_blank" class="btn-teal text-white px-7 py-4 rounded-xl font-bold shadow-xl flex items-center gap-2 text-lg">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp Now
+                    </a>
+                    <a href="tel:+919621670470" class="bg-white text-medical hover:bg-slate-50 px-7 py-4 rounded-xl font-bold shadow-xl transition flex items-center gap-2 text-lg">
+                        <i class="fa-solid fa-phone-volume"></i> Emergency Call
+                    </a>
+                </div>
+                <!-- Stats -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-14 max-w-3xl">
+                    <div class="glass-card p-5 rounded-2xl text-center stat-card">
+                        <p class="font-bold text-3xl counter-num" data-target="24">24x7</p>
+                        <p class="text-xs text-white/70 mt-1 font-medium">Emergency Care</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center stat-card">
+                        <p class="font-bold text-3xl counter-num">ICU</p>
+                        <p class="text-xs text-white/70 mt-1 font-medium">& NICU Care</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center stat-card">
+                        <p class="font-bold text-3xl counter-num" data-target="15">15+</p>
+                        <p class="text-xs text-white/70 mt-1 font-medium">Specialists</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl text-center stat-card">
+                        <p class="font-bold text-3xl counter-num" data-target="50">50+</p>
+                        <p class="text-xs text-white/70 mt-1 font-medium">Beds Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Emergency Banner -->
+        <div class="bg-gradient-to-r from-red-50 via-red-100 to-red-50 border-y-2 border-red-200">
+            <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row items-center justify-between gap-5">
+                <div class="flex items-center gap-5">
+                    <div class="w-14 h-14 rounded-2xl bg-red-600 text-white flex justify-center items-center pulse shrink-0">
+                        <i class="fa-solid fa-truck-medical text-2xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl text-navyink">Medical Emergency?</h3>
+                        <p class="text-sm text-slate-600">Our ambulance and emergency response team is ready 24x7. Don't wait!</p>
+                    </div>
+                </div>
+                <div class="flex flex-wrap justify-center gap-3">
+                    <a href="tel:+916392097090" class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-xl font-bold transition flex items-center gap-2 shadow-lg"><i class="fa-solid fa-phone"></i> 6392097090</a>
+                    <a href="tel:+919621670470" class="bg-red-600 hover:bg-red-700 text-white px-6 py-3 rounded-xl font-bold transition flex items-center gap-2 shadow-lg"><i class="fa-solid fa-phone"></i> 9621670470</a>
+                    <a href="https://wa.me/919621670470?text=Hello%20Insaniyat%20India%20Hospital%2C%20I%20need%20emergency%20assistance." target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-xl font-bold transition flex items-center gap-2 shadow-lg"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- निशुल्क OPD Special Offer Section -->
+        <div class="bg-gradient-to-br from-yellow-50 via-orange-50 to-yellow-100 py-16 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-yellow-200/30 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-48 h-48 bg-orange-200/30 rounded-full blur-3xl"></div>
+            <div class="max-w-7xl mx-auto px-4 relative">
+                <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 border-2 border-yellow-200">
+                    <div class="shrink-0">
+                        <div class="w-32 h-32 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-3xl flex items-center justify-center text-white shadow-xl animate-float">
+                            <div class="text-center">
+                                <i class="fa-solid fa-hand-holding-medical text-4xl"></i>
+                                <p class="text-xs font-bold mt-1">FREE</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex-1 text-center md:text-left">
+                        <div class="inline-flex items-center gap-2 bg-red-100 text-red-700 px-4 py-1.5 rounded-full text-sm font-bold mb-3">
+                            <i class="fa-solid fa-fire"></i> LIMITED TIME OFFER
+                        </div>
+                        <h3 class="font-extrabold text-3xl md:text-4xl text-navyink">निशुल्क OPD — Free Doctor Consultation</h3>
+                        <p class="mt-3 text-slate-600 leading-relaxed text-lg">आपके अपने शहर Lucknow में अब स्वास्थ्य सेवाएं हुई आसान और किफायती। Insaniyat India Hospital brings you <strong>FREE OPD consultations</strong> with experienced specialists. Walk in or book your appointment now!</p>
+                        <div class="flex flex-wrap gap-3 mt-6 justify-center md:justify-start">
+                            <a href="https://wa.me/919621670470?text=I%20want%20to%20book%20a%20free%20OPD%20consultation%20under%20the%20Nishulk%20OPD%20offer." target="_blank" class="btn-teal text-white px-6 py-3 rounded-xl font-bold flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i> Book Free OPD</a>
+                            <a href="tel:+919621670470" class="bg-navyink hover:bg-navydeep text-white px-6 py-3 rounded-xl font-bold transition flex items-center gap-2"><i class="fa-solid fa-phone"></i> Call Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome / About Preview -->
+        <div class="max-w-7xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-14 items-center">
+            <div class="animate-slide-left">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Welcome to Insaniyat India Hospital</p>
+                <div class="section-divider mt-3"></div>
+                <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4 leading-tight">Compassionate Care,<br>Advanced Medicine</h3>
+                <p class="mt-5 leading-relaxed text-slate-600 text-lg">Insaniyat India Hospital is a multi-speciality healthcare institution in Lucknow built around one simple promise: every patient deserves respectful, timely and dependable medical care.</p>
+                <p class="mt-4 leading-relaxed text-slate-600">Whether you need an urgent consultation, planned surgery, diagnostic testing, critical care or long-term support, our team listens carefully, explains every step and helps families make informed healthcare decisions.</p>
+                <ul class="mt-8 space-y-4">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-teal mt-1 text-lg"></i><span>State-of-the-art ICU, NICU and ventilator support</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-teal mt-1 text-lg"></i><span>Advanced diagnostics and modern operation theatre facilities</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-teal mt-1 text-lg"></i><span>Affordable, transparent and ethical treatment plans</span></li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-circle-check text-teal mt-1 text-lg"></i><span>Experienced multi-speciality doctors and trained nursing staff</span></li>
+                </ul>
+                <a onclick="showPage('about')" class="inline-flex mt-8 cursor-pointer btn-primary text-white px-6 py-3 rounded-xl font-bold items-center gap-2">Learn More About Us <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="grid grid-cols-2 gap-4 animate-slide-right">
+                <div class="bg-gradient-to-br from-medical to-medicaldark p-7 rounded-2xl text-white card-hover shadow-lg">
+                    <i class="fa-solid fa-heart-pulse text-3xl mb-4 opacity-90"></i>
+                    <h4 class="font-bold text-lg">Critical Care</h4>
+                    <p class="text-sm text-white/80 mt-2">Continuous monitoring and rapid support for serious conditions.</p>
+                </div>
+                <div class="bg-white border-2 border-slate-100 p-7 rounded-2xl mt-8 card-hover shadow-md">
+                    <i class="fa-solid fa-baby text-3xl text-teal mb-4"></i>
+                    <h4 class="font-bold text-lg text-navyink">NICU Care</h4>
+                    <p class="text-sm text-slate-500 mt-2">Special attention and clinical support for newborns.</p>
+                </div>
+                <div class="bg-white border-2 border-slate-100 p-7 rounded-2xl card-hover shadow-md">
+                    <i class="fa-solid fa-droplet text-3xl text-teal mb-4"></i>
+                    <h4 class="font-bold text-lg text-navyink">Dialysis</h4>
+                    <p class="text-sm text-slate-500 mt-2">Safe, hygienic and supervised renal care.</p>
+                </div>
+                <div class="bg-gradient-to-br from-teal to-emerald-500 p-7 rounded-2xl mt-8 text-white card-hover shadow-lg">
+                    <i class="fa-solid fa-lungs text-3xl mb-4 opacity-90"></i>
+                    <h4 class="font-bold text-lg">Ventilator</h4>
+                    <p class="text-sm text-white/80 mt-2">Advanced life-support managed by trained staff.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Preview -->
+        <div class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto">
+                    <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Facilities</p>
+                    <div class="section-divider mx-auto mt-3"></div>
+                    <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">Comprehensive Medical Services</h3>
+                    <p class="mt-4 text-slate-600 text-lg">From diagnosis to treatment and recovery, our coordinated services help patients receive the right care without unnecessary delays.</p>
+                </div>
+                <div id="homeServices" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-7 mt-12"></div>
+                <div class="text-center mt-12">
+                    <a onclick="showPage('services')" class="cursor-pointer inline-flex items-center gap-2 btn-primary text-white px-8 py-3.5 rounded-xl font-bold">Explore All Services <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Doctors Preview -->
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="flex flex-wrap justify-between items-end gap-4 mb-12">
+                <div>
+                    <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Team</p>
+                    <div class="section-divider mt-3"></div>
+                    <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">Meet Our Specialists</h3>
+                </div>
+                <a onclick="showPage('doctors')" class="cursor-pointer font-bold text-medical hover:text-teal transition flex items-center gap-2">View All Doctors <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div id="homeDoctors" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-7"></div>
+        </div>
+
+        <!-- Gallery Preview -->
+        <div class="bg-slate-100 py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto">
+                    <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Gallery</p>
+                    <div class="section-divider mx-auto mt-3"></div>
+                    <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">Hospital Infrastructure</h3>
+                    <p class="mt-4 text-slate-600">Take a look at our modern facilities, advanced equipment, and patient-friendly environment.</p>
+                </div>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-10">
+                    <div onclick="showPage('gallery')" class="gallery-item rounded-2xl overflow-hidden h-48 relative group cursor-pointer">
+                        <img src="https://scontent.flko13-1.fna.fbcdn.net/v/t39.99422-6/776040596_2395319017663745_3269647693599972814_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s1599x899&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=a3nG2f7oKbsQ7kNvwEm3pw9&_nc_oc=Adrdtg8OVKWqhVgFMbrsf24X-p-JMPB4s1zohiXjQjCet6ygFw4o76nvAremidO6oCIVUUz1fMCTu2nKzW3GYVuu&_nc_zt=14&_nc_ht=scontent.flko13-1.fna&_nc_gid=hLmDw-vOBJfjKtNMnkr8UQ&_nc_ss=7b3a8&oh=00_AQXla1wHsfp-_CbJBLLCvGOAcHJ2kwvtI_t2IJP5gnmmwg&oe=6B135416" alt="Hospital Building" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-medical/0 group-hover:bg-medical/40 transition-all flex items-center justify-center"><i class="fa-solid fa-expand text-white opacity-0 group-hover:opacity-100 transition text-2xl"></i></div>
+                    </div>
+                    <div onclick="showPage('gallery')" class="gallery-item rounded-2xl overflow-hidden h-48 relative group cursor-pointer">
+                        <img src="https://scontent.flko7-5.fna.fbcdn.net/v/t39.99422-6/762178858_3490647954434262_3383435136732109460_n.png?stp=dst-jpg_tt6&cstp=mx960x788&ctp=s960x788&_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=OU5VNptMP8UQ7kNvwGIxDyk&_nc_oc=Ado1YmIZ2PDspHfkIoJN4AuPi_Fz3h5zhM59uh3cauK4lknLOToEJxteZusWHhPe4OtrSknuKh-Vq35240aBvELr&_nc_zt=14&_nc_ht=scontent.flko7-5.fna&_nc_gid=K3lbF1tPwO2W2krkecNdOw&_nc_ss=7b3a8&oh=00_AQWAeVPurC-5gk1_TwKKE1pydS_fLV-0VIcOMIeoJZNtXg&oe=6B133CD0" alt="Operation Theatre" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-medical/0 group-hover:bg-medical/40 transition-all flex items-center justify-center"><i class="fa-solid fa-expand text-white opacity-0 group-hover:opacity-100 transition text-2xl"></i></div>
+                    </div>
+                    <div onclick="showPage('gallery')" class="gallery-item rounded-2xl overflow-hidden h-48 relative group cursor-pointer">
+                        <img src="https://scontent.flko7-2.fna.fbcdn.net/v/t39.99422-6/752822730_4556913457902025_9140343382619572356_n.png?stp=dst-jpg_tt6&cstp=mx918x2048&ctp=s918x2048&_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3BDQPiv49WQQ7kNvwF6YHT0&_nc_oc=AdrbWfxgVKcYf18So9b08d9Tf_Vmj5200lm6V5xRdJNNn1zaLnNmh4FcZEyLufLDYjZxVHPJktGquPGeSknyIuPv&_nc_zt=14&_nc_ht=scontent.flko7-2.fna&_nc_gid=zHvsvakrJ1I4RM02oUQIZg&_nc_ss=7b3a8&oh=00_AQU__JqwudTsQV8De_jGWGpSL5WmCtBMWmcyZ9WPvgY-eQ&oe=6B1344ED" alt="Patient Care" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-medical/0 group-hover:bg-medical/40 transition-all flex items-center justify-center"><i class="fa-solid fa-expand text-white opacity-0 group-hover:opacity-100 transition text-2xl"></i></div>
+                    </div>
+                    <div onclick="showPage('gallery')" class="gallery-item rounded-2xl overflow-hidden h-48 relative group cursor-pointer">
+                        <img src="https://scontent.flko7-4.fna.fbcdn.net/v/t39.99422-6/754126907_3685276098304812_8512260020410133818_n.png?stp=dst-jpg_tt6&cstp=mx1280x960&ctp=s1280x960&_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=rIDG9fg9JzYQ7kNvwEo4Ole&_nc_oc=AdpRNaTKYNsQMbpt_g5K66eNR--JkAf-jS5R_jQ2cXv9MFUuEUtTTVViIQ9V5alhufBzsuDetigEanXZ6HArKv7l&_nc_zt=14&_nc_ht=scontent.flko7-4.fna&_nc_gid=n8qUKsE6dwVCR5cAShLMtQ&_nc_ss=7b3a8&oh=00_AQVntwnkhrkBd9UUbu2kmRCEdcP_t6zY6HoFHVwzzg6cUQ&oe=6B133CD4" alt="Hospital Interior" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-medical/0 group-hover:bg-medical/40 transition-all flex items-center justify-center"><i class="fa-solid fa-expand text-white opacity-0 group-hover:opacity-100 transition text-2xl"></i></div>
+                    </div>
+                </div>
+                <div class="text-center mt-8">
+                    <a onclick="showPage('gallery')" class="cursor-pointer inline-flex items-center gap-2 btn-teal text-white px-7 py-3 rounded-xl font-bold">View Full Gallery <i class="fa-solid fa-images"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Testimonials -->
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full opacity-5">
+                <div class="absolute top-10 left-10 text-[200px] font-bold text-white">“</div>
+                <div class="absolute bottom-10 right-10 text-[200px] font-bold text-white rotate-180">”</div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 relative">
+                <div class="text-center max-w-2xl mx-auto">
+                    <p class="text-teal font-bold uppercase tracking-widest text-sm">Testimonials</p>
+                    <div class="section-divider mx-auto mt-3"></div>
+                    <h3 class="font-bold text-3xl md:text-4xl mt-4">What Our Patients Say</h3>
+                </div>
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                    <div class="glass-card rounded-2xl p-8 card-hover">
+                        <div class="flex items-center gap-1 text-yellow-400 mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-white/85 leading-relaxed">"Insaniyat India Hospital mein meri maa ka ilaj bahut acche se hua. Doctors ne har step samjhaya aur staff bahut caring tha. Dil se shukriya!"</p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <div class="w-11 h-11 bg-teal/30 rounded-full flex items-center justify-center"><i class="fa-solid fa-user text-teal"></i></div>
+                            <div><p class="font-bold">Rajesh Kumar</p><p class="text-xs text-white/50">Patient's Family</p></div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-2xl p-8 card-hover">
+                        <div class="flex items-center gap-1 text-yellow-400 mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-white/85 leading-relaxed">"Emergency mein ambulance 15 minute mein aa gayi. ICU mein bahut acchi dekhbhal hui. Treatment bhi affordable tha. Highly recommended hospital."</p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <div class="w-11 h-11 bg-teal/30 rounded-full flex items-center justify-center"><i class="fa-solid fa-user text-teal"></i></div>
+                            <div><p class="font-bold">Sunita Devi</p><p class="text-xs text-white/50">Patient</p></div>
+                        </div>
+                    </div>
+                    <div class="glass-card rounded-2xl p-8 card-hover">
+                        <div class="flex items-center gap-1 text-yellow-400 mb-4"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <p class="text-white/85 leading-relaxed">"Mere bachche ka NICU mein treatment hua. Staff ne family ko har update diya aur baby ki care exceptional thi. Thank you Insaniyat team!"</p>
+                        <div class="flex items-center gap-3 mt-6">
+                            <div class="w-11 h-11 bg-teal/30 rounded-full flex items-center justify-center"><i class="fa-solid fa-user text-teal"></i></div>
+                            <div><p class="font-bold">Ayesha Khan</p><p class="text-xs text-white/50">Mother</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Callback Form -->
+        <div class="bg-gradient-to-br from-medical to-medicaldark text-white py-20">
+            <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-teal-200 font-bold uppercase tracking-widest text-sm">Get In Touch</p>
+                    <h3 class="font-bold text-3xl md:text-4xl mt-3">Request a Call Back</h3>
+                    <p class="mt-4 text-white/85 leading-relaxed text-lg">Share your details and our team will arrange a call, consultation or appointment for you within 30 minutes.</p>
+                    <div class="mt-8 space-y-4 text-white/90">
+                        <p class="flex items-center gap-3"><i class="fa-solid fa-location-dot w-6 text-teal-200"></i> Prema Bihar, Alam Nagar Crossing, Mohan Road, Lucknow 226017</p>
+                        <p class="flex items-center gap-3"><i class="fa-solid fa-phone w-6 text-teal-200"></i> +91 9621670470 · +91 9621670470</p>
+                        <p class="flex items-center gap-3"><i class="fa-solid fa-headset w-6 text-teal-200"></i> 0522-6180077</p>
+                        <p class="flex items-center gap-3"><i class="fa-brands fa-whatsapp w-6 text-teal-200"></i> WhatsApp support available 24x7</p>
+                    </div>
+                    <div class="flex gap-3 mt-6">
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-teal rounded-full flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-pink-500 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-blue-400 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#" class="w-10 h-10 bg-white/10 hover:bg-red-600 rounded-full flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <form onsubmit="sendWhatsApp(event, 'callback')" class="bg-white rounded-3xl p-8 text-slate-700 shadow-2xl">
+                    <h4 class="font-bold text-xl text-navyink mb-6">Fill Your Details</h4>
+                    <input class="input-style mb-4" name="name" required placeholder="Full Name">
+                    <input class="input-style mb-4" name="phone" required type="tel" placeholder="Phone Number">
+                    <select class="input-style mb-4" name="preference" required>
+                        <option value="">Preferred Response Method</option>
+                        <option>WhatsApp message</option>
+                        <option>Phone call</option>
+                        <option>Appointment booking</option>
+                    </select>
+                    <textarea class="input-style mb-4" name="message" rows="3" placeholder="How can we help you?"></textarea>
+                    <button class="w-full btn-teal text-white font-bold py-4 rounded-xl text-lg"><i class="fa-brands fa-whatsapp mr-2"></i> Send Request on WhatsApp</button>
+                    <p class="text-xs text-slate-400 text-center mt-3">Submitting opens WhatsApp securely with your request.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT PAGE ==================== -->
+    <section id="about" class="page">
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 text-center relative overflow-hidden">
+            <div class="absolute inset-0 hero-pattern"></div>
+            <div class="relative">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Know Us Better</p>
+                <h2 class="font-extrabold text-4xl md:text-5xl mt-3">About Us</h2>
+                <p class="text-white/60 mt-3 text-lg">Caring for Lucknow with dedication, skill and compassion</p>
+                <div class="flex justify-center gap-2 mt-4 text-sm text-white/50">
+                    <a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition">Home</a> <span>/</span> <span class="text-teal">About Us</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-14 items-center">
+            <div class="relative">
+                <img src="https://scontent.flko13-1.fna.fbcdn.net/v/t39.99422-6/774502904_1780262872978613_6656091138043422837_n.png?stp=dst-jpg_tt6&cstp=mx1599x899&ctp=s1599x899&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=127cfc&_nc_ohc=5zXKytd50K4Q7kNvwEqZhkI&_nc_oc=Adq17JO7itCnSPcVNn7sFlcjZsVhi6WOZznLFcvY0uo20UJ6w13XSJJFAjRduAqRhJjGe0pSGy4FyFVz7V3njNb9&_nc_zt=14&_nc_ht=scontent.flko13-1.fna&_nc_gid=p25gOO5X4ej_Lhduq0Oo3g&_nc_ss=7b3a8&oh=00_AQUHd6l85nf8VQ2HLu_4kMmSpAnuZygFVvnfm6wSPwgtBA&oe=6B132264" alt="Insaniyat India Hospital" class="rounded-3xl shadow-2xl w-full object-cover h-96">
+                <div class="absolute -bottom-6 -right-6 bg-teal text-white rounded-2xl p-5 shadow-xl hidden md:block">
+                    <p class="font-bold text-3xl">10+</p>
+                    <p class="text-sm">Years of Trust</p>
+                </div>
+            </div>
+            <div>
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Who We Are</p>
+                <div class="section-divider mt-3"></div>
+                <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4 leading-tight">Serving Health with Humanity</h3>
+                <p class="mt-5 leading-relaxed text-slate-600 text-lg">Insaniyat India Hospital was founded to make dependable healthcare accessible to every family in Lucknow. We understand that illness can be stressful for patients and their loved ones, which is why we focus on clear communication, compassionate support and clinically appropriate treatment at every stage.</p>
+                <p class="mt-4 leading-relaxed text-slate-600">Our multi-disciplinary approach connects emergency care, diagnostics, specialist consultation, surgery, intensive care and recovery planning — creating a smoother care journey and giving families confidence.</p>
+                <div class="grid grid-cols-3 gap-5 mt-10 text-center">
+                    <div class="bg-softblue rounded-2xl p-5"><p class="text-3xl font-bold text-medical">50+</p><p class="text-xs text-slate-500 mt-1 font-medium">Beds</p></div>
+                    <div class="bg-softteal rounded-2xl p-5"><p class="text-3xl font-bold text-teal">15+</p><p class="text-xs text-slate-500 mt-1 font-medium">Specialists</p></div>
+                    <div class="bg-softblue rounded-2xl p-5"><p class="text-3xl font-bold text-medical">24x7</p><p class="text-xs text-slate-500 mt-1 font-medium">Care</p></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-8">
+                <div class="border-2 border-slate-100 rounded-3xl p-10 card-hover">
+                    <div class="w-16 h-16 rounded-2xl bg-medical/10 text-medical flex items-center justify-center text-3xl mb-5"><i class="fa-solid fa-bullseye"></i></div>
+                    <h3 class="font-bold text-2xl text-navyink">Our Mission</h3>
+                    <p class="mt-4 leading-relaxed text-slate-600 text-lg">To provide compassionate, affordable and high-quality healthcare while treating every patient with dignity. We aim to make "insaniyat" — humanity — the foundation of each consultation, procedure and recovery plan.</p>
+                </div>
+                <div class="border-2 border-slate-100 rounded-3xl p-10 card-hover">
+                    <div class="w-16 h-16 rounded-2xl bg-teal/10 text-teal flex items-center justify-center text-3xl mb-5"><i class="fa-solid fa-eye"></i></div>
+                    <h3 class="font-bold text-2xl text-navyink">Our Vision</h3>
+                    <p class="mt-4 leading-relaxed text-slate-600 text-lg">To be one of Lucknow's most trusted multi-speciality hospitals, known for clinical excellence, ethical practice, modern infrastructure and accessible healthcare for every section of society.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Values -->
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="text-center max-w-2xl mx-auto">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Core Values</p>
+                <div class="section-divider mx-auto mt-3"></div>
+                <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">What Drives Us Every Day</h3>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+                <div class="text-center p-8 rounded-2xl bg-white border-2 border-slate-100 card-hover">
+                    <div class="w-16 h-16 mx-auto bg-red-100 rounded-2xl flex items-center justify-center text-red-500 text-2xl mb-4"><i class="fa-solid fa-heart"></i></div>
+                    <h4 class="font-bold text-navyink text-lg">Compassion</h4>
+                    <p class="text-sm text-slate-500 mt-2">Every patient is treated with empathy, warmth and respect.</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl bg-white border-2 border-slate-100 card-hover">
+                    <div class="w-16 h-16 mx-auto bg-blue-100 rounded-2xl flex items-center justify-center text-blue-500 text-2xl mb-4"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h4 class="font-bold text-navyink text-lg">Integrity</h4>
+                    <p class="text-sm text-slate-500 mt-2">Transparent, honest and ethical medical practice always.</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl bg-white border-2 border-slate-100 card-hover">
+                    <div class="w-16 h-16 mx-auto bg-green-100 rounded-2xl flex items-center justify-center text-green-500 text-2xl mb-4"><i class="fa-solid fa-award"></i></div>
+                    <h4 class="font-bold text-navyink text-lg">Excellence</h4>
+                    <p class="text-sm text-slate-500 mt-2">Pursuing the highest standards in clinical care and service.</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl bg-white border-2 border-slate-100 card-hover">
+                    <div class="w-16 h-16 mx-auto bg-purple-100 rounded-2xl flex items-center justify-center text-purple-500 text-2xl mb-4"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h4 class="font-bold text-navyink text-lg">Accessibility</h4>
+                    <p class="text-sm text-slate-500 mt-2">Healthcare that reaches everyone, without barriers.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chairman Message -->
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="bg-gradient-to-br from-navyink to-navydeep rounded-3xl overflow-hidden grid md:grid-cols-5 shadow-2xl">
+                <div class="md:col-span-2 p-10 flex items-center justify-center text-center text-white bg-gradient-to-br from-medical/30 to-teal/20">
+                    <div>
+                        <div class="w-36 h-36 rounded-full bg-white/10 border-4 border-white/30 flex items-center justify-center mx-auto text-6xl"><i class="fa-solid fa-user-tie"></i></div>
+                        <p class="font-bold text-xl mt-5">Kudrat Ullah Khan</p>
+                        <p class="text-teal-200 text-sm font-medium">Chairman</p>
+                        <p class="text-white/50 text-xs mt-1">Insaniyat India Hospital</p>
+                    </div>
+                </div>
+                <div class="md:col-span-3 p-10 text-white">
+                    <i class="fa-solid fa-quote-left text-5xl text-teal/30"></i>
+                    <h3 class="font-bold text-2xl mt-3">Chairman's Message</h3>
+                    <p class="mt-5 text-white/90 leading-relaxed text-lg">"At Insaniyat India Hospital, we believe healthcare is a right, not a privilege. Our institution is built on trust, integrity and humanity. Every member of our team works to ensure patients receive the best possible care with respect, transparency and compassion."</p>
+                    <p class="mt-4 text-white/90 leading-relaxed">"We are committed to making quality healthcare accessible to every family in Lucknow. The Nishulk OPD initiative is our small step towards a healthier community. Your health and well-being remain our highest priority."</p>
+                    <p class="mt-6 font-bold text-teal">— Kudrat Ullah Khan, Chairman</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Infrastructure -->
+        <div class="bg-slate-50 py-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center max-w-2xl mx-auto">
+                    <p class="text-teal font-bold uppercase tracking-widest text-sm">Infrastructure</p>
+                    <div class="section-divider mx-auto mt-3"></div>
+                    <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">World-Class Hospital Facilities</h3>
+                </div>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-12">
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-medical/10 rounded-xl flex items-center justify-center text-medical text-xl"><i class="fa-solid fa-bed-pulse"></i></div>
+                        <div><h4 class="font-bold text-navyink">50+ Patient Beds</h4><p class="text-sm text-slate-500 mt-1">General, semi-private and private wards with modern amenities.</p></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-teal/10 rounded-xl flex items-center justify-center text-teal text-xl"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <div><h4 class="font-bold text-navyink">ICU Unit</h4><p class="text-sm text-slate-500 mt-1">Fully equipped intensive care with continuous monitoring.</p></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-medical/10 rounded-xl flex items-center justify-center text-medical text-xl"><i class="fa-solid fa-baby"></i></div>
+                        <div><h4 class="font-bold text-navyink">NICU Unit</h4><p class="text-sm text-slate-500 mt-1">Advanced neonatal intensive care for premature and critical newborns.</p></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-teal/10 rounded-xl flex items-center justify-center text-teal text-xl"><i class="fa-solid fa-lungs"></i></div>
+                        <div><h4 class="font-bold text-navyink">Ventilator Support</h4><p class="text-sm text-slate-500 mt-1">Life-support systems managed by trained critical care staff.</p></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-medical/10 rounded-xl flex items-center justify-center text-medical text-xl"><i class="fa-solid fa-droplet"></i></div>
+                        <div><h4 class="font-bold text-navyink">Dialysis Unit</h4><p class="text-sm text-slate-500 mt-1">Hygienic, supervised dialysis with comfortable patient environment.</p></div>
+                    </div>
+                    <div class="bg-white rounded-2xl p-7 border card-hover flex items-start gap-4">
+                        <div class="w-12 h-12 shrink-0 bg-teal/10 rounded-xl flex items-center justify-center text-teal text-xl"><i class="fa-solid fa-truck-medical"></i></div>
+                        <div><h4 class="font-bold text-navyink">24x7 Ambulance</h4><p class="text-sm text-slate-500 mt-1">Emergency ambulance service with trained paramedics on board.</p></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES PAGE ==================== -->
+    <section id="services" class="page">
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 text-center relative overflow-hidden">
+            <div class="absolute inset-0 hero-pattern"></div>
+            <div class="relative">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">What We Offer</p>
+                <h2 class="font-extrabold text-4xl md:text-5xl mt-3">Our Services</h2>
+                <p class="text-white/60 mt-3 text-lg">Comprehensive multi-speciality care, explained clearly for every patient</p>
+                <div class="flex justify-center gap-2 mt-4 text-sm text-white/50">
+                    <a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition">Home</a> <span>/</span> <span class="text-teal">Services</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="max-w-3xl mb-12">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Healthcare Under One Roof</p>
+                <div class="section-divider mt-3"></div>
+                <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">Focused Treatment with Patient-First Guidance</h3>
+                <p class="mt-4 leading-relaxed text-slate-600 text-lg">Every service at Insaniyat India Hospital is designed to support accurate diagnosis, timely intervention and safe recovery. Our team helps patients understand their options, expected next steps and the specialist best suited to their condition.</p>
+            </div>
+            <div id="serviceList" class="space-y-7"></div>
+        </div>
+
+        <div class="bg-gradient-to-r from-teal to-medical py-16 text-white text-center">
+            <div class="max-w-3xl mx-auto px-4">
+                <h3 class="font-bold text-2xl md:text-3xl">Need Help Choosing the Right Specialist?</h3>
+                <p class="mt-3 text-white/85 text-lg">Send us a WhatsApp request with your symptoms or treatment requirement. Our team will guide you toward the appropriate department.</p>
+                <div class="flex flex-wrap justify-center gap-4 mt-6">
+                    <a onclick="showPage('contact')" class="cursor-pointer bg-white text-medical font-bold px-8 py-3.5 rounded-xl hover:bg-slate-50 transition flex items-center gap-2">Contact Our Care Team <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="https://wa.me/919621670470?text=I%20need%20help%20choosing%20the%20right%20specialist." target="_blank" class="bg-navyink text-white font-bold px-8 py-3.5 rounded-xl hover:bg-navydeep transition flex items-center gap-2"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DOCTORS PAGE ==================== -->
+    <section id="doctors" class="page">
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 text-center relative overflow-hidden">
+            <div class="absolute inset-0 hero-pattern"></div>
+            <div class="relative">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Medical Team</p>
+                <h2 class="font-extrabold text-4xl md:text-5xl mt-3">Our Doctors</h2>
+                <p class="text-white/60 mt-3 text-lg">Experienced specialists dedicated to your health and recovery</p>
+                <div class="flex justify-center gap-2 mt-4 text-sm text-white/50">
+                    <a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition">Home</a> <span>/</span> <span class="text-teal">Doctors</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="max-w-3xl mb-12">
+                <h3 class="font-bold text-2xl md:text-3xl text-navyink">Specialist Consultation Made Simple</h3>
+                <p class="text-slate-600 mt-3 text-lg">Our medical team works closely across departments to provide coordinated treatment. Use the appointment button for any profile to send an immediate WhatsApp appointment request.</p>
+            </div>
+            <div id="allDoctors" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+
+            <div class="mt-16 bg-gradient-to-r from-softblue to-softteal rounded-3xl p-10 text-center">
+                <i class="fa-solid fa-user-plus text-4xl text-medical mb-4"></i>
+                <h3 class="font-bold text-2xl text-navyink">Want to Join Our Medical Team?</h3>
+                <p class="text-slate-600 mt-2 max-w-xl mx-auto">We are always looking for dedicated doctors, nurses and healthcare professionals. Send us your profile and CV.</p>
+                <a href="https://wa.me/919621670470?text=I%20am%20interested%20in%20joining%20the%20medical%20team%20at%20Insaniyat%20India%20Hospital." target="_blank" class="inline-flex mt-5 btn-primary text-white px-7 py-3 rounded-xl font-bold items-center gap-2"><i class="fa-brands fa-whatsapp"></i> Apply via WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== GALLERY PAGE ==================== -->
+    <section id="gallery" class="page">
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 text-center relative overflow-hidden">
+            <div class="absolute inset-0 hero-pattern"></div>
+            <div class="relative">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Our Infrastructure</p>
+                <h2 class="font-extrabold text-4xl md:text-5xl mt-3">Gallery</h2>
+                <p class="text-white/60 mt-3 text-lg">Explore our modern facilities and patient-friendly environment</p>
+                <div class="flex justify-center gap-2 mt-4 text-sm text-white/50">
+                    <a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition">Home</a> <span>/</span> <span class="text-teal">Gallery</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Photo Gallery</p>
+                <div class="section-divider mx-auto mt-3"></div>
+                <h3 class="font-bold text-3xl md:text-4xl text-navyink mt-4">Inside Insaniyat India Hospital</h3>
+                <p class="mt-4 text-slate-600 text-lg">Take a virtual tour of our hospital — from reception to operation theatre, ICU to pharmacy.</p>
+            </div>
+            <!-- Gallery Grid - 20 Images -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5" id="galleryGrid"></div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT PAGE ==================== -->
+    <section id="contact" class="page">
+        <div class="bg-gradient-to-br from-navyink to-navydeep text-white py-20 text-center relative overflow-hidden">
+            <div class="absolute inset-0 hero-pattern"></div>
+            <div class="relative">
+                <p class="text-teal font-bold uppercase tracking-widest text-sm">Reach Out</p>
+                <h2 class="font-extrabold text-4xl md:text-5xl mt-3">Contact Us</h2>
+                <p class="text-white/60 mt-3 text-lg">Appointments, care guidance and emergency support — we are here to help</p>
+                <div class="flex justify-center gap-2 mt-4 text-sm text-white/50">
+                    <a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition">Home</a> <span>/</span> <span class="text-teal">Contact Us</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-20">
+            <!-- Contact Cards -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-14">
+                <div class="bg-white border-2 border-slate-100 rounded-2xl p-7 text-center card-hover">
+                    <div class="w-14 h-14 mx-auto bg-medical/10 text-medical rounded-2xl flex justify-center items-center text-2xl mb-4"><i class="fa-solid fa-location-dot"></i></div>
+                    <h3 class="font-bold text-navyink">Visit Us</h3>
+                    <p class="text-sm leading-relaxed text-slate-600 mt-2">Prema Bihar, Near Bhaptamau, Alam Nagar Crossing, Mohan Road, Lucknow 226017</p>
+                </div>
+                <div class="bg-white border-2 border-slate-100 rounded-2xl p-7 text-center card-hover">
+                    <div class="w-14 h-14 mx-auto bg-teal/10 text-teal rounded-2xl flex justify-center items-center text-2xl mb-4"><i class="fa-solid fa-phone"></i></div>
+                    <h3 class="font-bold text-navyink">Call Us</h3>
+                    <p class="text-sm leading-relaxed text-slate-600 mt-2">
+                        <a class="hover:text-medical font-medium" href="tel:+919621670470">+91 9621670470</a><br>
+                        <a class="hover:text-medical font-medium" href="tel:+919621670470">+91 9621670470</a><br>
+                        <a class="hover:text-medical font-medium" href="tel:05226180077">0522-6180077</a>
+                    </p>
+                </div>
+                <div class="bg-white border-2 border-slate-100 rounded-2xl p-7 text-center card-hover">
+                    <div class="w-14 h-14 mx-auto bg-green-100 text-green-600 rounded-2xl flex justify-center items-center text-2xl mb-4"><i class="fa-brands fa-whatsapp"></i></div>
+                    <h3 class="font-bold text-navyink">WhatsApp</h3>
+                    <p class="text-sm leading-relaxed text-slate-600 mt-2">
+                        <a class="hover:text-green-600 font-medium" href="https://wa.me/919621670470" target="_blank">Chat with us on WhatsApp</a><br>
+                        <span class="text-xs text-slate-400">Available 24x7 for queries</span>
+                    </p>
+                </div>
+                <div class="bg-white border-2 border-slate-100 rounded-2xl p-7 text-center card-hover">
+                    <div class="w-14 h-14 mx-auto bg-medical/10 text-medical rounded-2xl flex justify-center items-center text-2xl mb-4"><i class="fa-solid fa-clock"></i></div>
+                    <h3 class="font-bold text-navyink">Hospital Timings</h3>
+                    <p class="text-sm leading-relaxed text-slate-600 mt-2">OPD: 9:00 AM - 9:00 PM<br><span class="text-red-600 font-semibold">Emergency: 24x7 Open</span></p>
+                </div>
+            </div>
+
+            <!-- Map & Form -->
+            <div class="grid lg:grid-cols-2 gap-8 items-stretch">
+                <div class="rounded-3xl overflow-hidden shadow-xl min-h-[500px] relative border-2 border-slate-100">
+                    <iframe class="absolute inset-0 w-full h-full border-0" loading="lazy" src="https://www.google.com/maps?q=Alam%20Nagar%20Crossing%20Mohan%20Road%20Lucknow&output=embed" title="Insaniyat India Hospital Location"></iframe>
+                </div>
+                <div class="bg-white border-2 border-slate-100 rounded-3xl p-8 shadow-lg">
+                    <div class="flex items-center gap-4 mb-6">
+                        <div class="w-14 h-14 rounded-2xl bg-green-100 text-green-600 flex justify-center items-center text-2xl"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <h3 class="font-bold text-2xl text-navyink">Send an Inquiry</h3>
+                            <p class="text-sm text-slate-500">Your details will open as a WhatsApp message to our care team.</p>
+                        </div>
+                    </div>
+                    <form onsubmit="sendWhatsApp(event, 'contact')">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <input class="input-style" name="firstName" required placeholder="First Name">
+                            <input class="input-style" name="lastName" required placeholder="Last Name">
+                            <input class="input-style" name="phone" required type="tel" placeholder="Phone Number">
+                            <input class="input-style" name="email" type="email" placeholder="Email (optional)">
+                        </div>
+                        <select class="input-style mt-4" name="department" required>
+                            <option value="">Select Department / Service</option>
+                            <option>General Medicine</option>
+                            <option>Emergency & Critical Care</option>
+                            <option>Orthopedics</option>
+                            <option>Neurology</option>
+                            <option>Gastro Surgery</option>
+                            <option>General Surgery</option>
+                            <option>NICU / Pediatrics</option>
+                            <option>Dialysis / Nephrology</option>
+                            <option>Diagnostics</option>
+                        </select>
+                        <select class="input-style mt-4" name="preference" required>
+                            <option value="">How would you prefer us to respond?</option>
+                            <option>WhatsApp message</option>
+                            <option>Phone call</option>
+                            <option>Appointment confirmation</option>
+                            <option>Emergency guidance</option>
+                        </select>
+                        <textarea class="input-style mt-4" name="message" rows="4" placeholder="Tell us about your concern, preferred appointment date or medical requirement."></textarea>
+                        <button class="w-full btn-teal text-white font-bold py-4 rounded-xl mt-5 text-lg"><i class="fa-brands fa-whatsapp mr-2"></i> Send Inquiry via WhatsApp</button>
+                        <p class="text-xs text-slate-400 mt-3 text-center">For life-threatening emergencies, please call <a href="tel:+919621670470" class="font-bold text-red-600">+91 9621670470</a> immediately.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-gradient-to-br from-navyink to-navydeep text-white pt-16 pb-6">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+            <div class="flex items-center gap-3 mb-5">
+                <div class="w-12 h-12 bg-gradient-to-br from-medical to-teal rounded-2xl flex justify-center items-center"><i class="fa-solid fa-plus text-lg"></i></div>
+                <div>
+                    <h4 class="font-bold text-lg">Insaniyat India Hospital</h4>
+                    <p class="text-xs text-teal">Lucknow</p>
+                </div>
+            </div>
+            <p class="text-white/60 text-sm leading-relaxed">आपके अपने शहर Lucknow में स्वास्थ्य सेवाएं हुई आसान, advanced और किफायती।</p>
+            <p class="text-teal/80 text-sm mt-2 leading-relaxed font-medium">"Aapke apne shehar Lucknow me ab swasthya sewaye hui aasan aur kifayati,"</p>
+            <div class="flex gap-3 mt-5">
+                <a href="#" class="w-10 h-10 bg-white/10 hover:bg-blue-600 rounded-xl flex items-center justify-center transition"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#" class="w-10 h-10 bg-white/10 hover:bg-pink-500 rounded-xl flex items-center justify-center transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="w-10 h-10 bg-white/10 hover:bg-blue-400 rounded-xl flex items-center justify-center transition"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#" class="w-10 h-10 bg-white/10 hover:bg-red-600 rounded-xl flex items-center justify-center transition"><i class="fa-brands fa-youtube"></i></a>
+                <a href="https://wa.me/919621670470" target="_blank" class="w-10 h-10 bg-white/10 hover:bg-green-600 rounded-xl flex items-center justify-center transition"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        <div>
+            <h5 class="font-bold mb-5 text-lg">Quick Links</h5>
+            <ul class="space-y-3 text-sm text-white/60">
+                <li><a onclick="showPage('home')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> Home</a></li>
+                <li><a onclick="showPage('about')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> About Us</a></li>
+                <li><a onclick="showPage('services')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> Services</a></li>
+                <li><a onclick="showPage('doctors')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> Doctors</a></li>
+                <li><a onclick="showPage('gallery')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> Gallery</a></li>
+                <li><a onclick="showPage('contact')" class="cursor-pointer hover:text-teal transition flex items-center gap-2"><i class="fa-solid fa-chevron-right text-xs text-teal"></i> Contact Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold mb-5 text-lg">Facilities</h5>
+            <ul class="space-y-3 text-sm text-white/60">
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> ICU & NICU</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> Ventilator Support</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> Dialysis Unit</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> Modern Operation Theatre</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> 24x7 Emergency</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> Diagnostics & Pathology</li>
+                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal text-xs"></i> Pharmacy</li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-bold mb-5 text-lg">Contact Info</h5>
+            <ul class="space-y-4 text-sm text-white/60">
+                <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-teal mt-1"></i><span>Prema Bihar, Near Bhaptamau, Alam Nagar Crossing, Mohan Road, Lucknow 226017</span></li>
+                <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-teal"></i><span>+91 9621670470</span></li>
+                <li class="flex items-center gap-3"><i class="fa-solid fa-phone text-teal"></i><span>+91 9621670470</span></li>
+                <li class="flex items-center gap-3"><i class="fa-solid fa-headset text-teal"></i><span>0522-6180077</span></li>
+                <li class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-teal"></i><span>WhatsApp Support</span></li>
+                <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-teal"></i><span>icare@insaniyatindia.com</span></li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-white/10 mt-12 pt-6 max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-3 text-sm text-white/40">
+        <p>© 2024 Insaniyat India Hospital, Lucknow. All rights reserved.</p>
+        <p>Designed with <i class="fa-solid fa-heart text-red-400"></i> for better healthcare.</p>
+    </div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/919621670470?text=Hello%20Insaniyat%20India%20Hospital" target="_blank" class="fixed right-6 bottom-24 z-50 w-14 h-14 bg-green-500 hover:bg-green-600 text-white rounded-full shadow-2xl flex items-center justify-center whatsapp-float transition" aria-label="WhatsApp">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+</a>
+<a href="tel:+919621670470" class="fixed right-6 bottom-6 z-50 w-14 h-14 bg-red-600 hover:bg-red-700 text-white rounded-full shadow-2xl flex items-center justify-center pulse" aria-label="Call emergency">
+    <i class="fa-solid fa-phone text-xl"></i>
+</a>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" onclick="closeLightbox()">
+    <button class="absolute top-6 right-6 text-white text-3xl hover:text-teal transition" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" src="" alt="Gallery" class="max-w-full max-h-full rounded-2xl shadow-2xl">
+</div>
+
+<script>
+    const whatsappNumber = '919621670470';
+
+    function showPage(id) {
+        document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+        document.getElementById(id).classList.add('active');
+        document.querySelectorAll('[data-nav]').forEach(link => {
+            link.classList.toggle('active-nav', link.dataset.nav === id);
+        });
+        document.getElementById('mobileMenu').classList.add('hidden');
+        document.getElementById('menuIcon').className = 'fa-solid fa-bars';
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMenu() {
+        const menu = document.getElementById('mobileMenu');
+        menu.classList.toggle('hidden');
+        document.getElementById('menuIcon').className = menu.classList.contains('hidden') ? 'fa-solid fa-bars' : 'fa-solid fa-xmark';
+    }
+
+    function sendWhatsApp(event, formType) {
+        event.preventDefault();
+        const data = new FormData(event.target);
+        let message = 'Hello Insaniyat India Hospital,%0A%0A';
+
+        if (formType === 'callback') {
+            message += '*New Call Back Request*%0A';
+            message += `Name: ${data.get('name')}%0A`;
+            message += `Phone: ${data.get('phone')}%0A`;
+            message += `Preferred Response: ${data.get('preference')}%0A`;
+            message += `Message: ${data.get('message') || 'Not specified'}%0A`;
+        } else {
+            message += '*New Hospital Inquiry / Appointment Request*%0A';
+            message += `Name: ${data.get('firstName')} ${data.get('lastName')}%0A`;
+            message += `Phone: ${data.get('phone')}%0A`;
+            message += `Email: ${data.get('email') || 'Not provided'}%0A`;
+            message += `Department: ${data.get('department')}%0A`;
+            message += `Preferred Response: ${data.get('preference')}%0A`;
+            message += `Concern / Message: ${data.get('message') || 'Not specified'}%0A`;
+        }
+
+        message += '%0APlease contact me at the earliest convenience. Thank you.';
+        window.open(`https://wa.me/${whatsappNumber}?text=${message}`, '_blank');
+        event.target.reset();
+    }
+
+    // Services Data
+    const services = [
+        { icon: 'fa-microscope', title: 'Diagnostics & Pathology', text: 'Our diagnostics department supports doctors with timely and reliable investigations. Services include laboratory testing, pathology, X-ray, ultrasound and other essential imaging support. Accurate reports help identify health concerns early, monitor ongoing treatment and allow specialists to plan the most appropriate care. Patients are guided about test preparation, report collection and relevant follow-up consultation.' },
+        { icon: 'fa-bed-pulse', title: 'ICU & Ventilator Support', text: 'Our intensive care services are equipped for patients who need close observation and advanced medical support. The ICU provides continuous monitoring of vital signs, emergency intervention capability, ventilator support and coordinated care by doctors, nurses and critical-care personnel. Families receive clear updates so they can understand the patient\'s clinical progress and care requirements.' },
+        { icon: 'fa-hospital-user', title: 'Modern Operation Theatre', text: 'Our operation theatre facilities are designed to support safe and organised surgical care. With sterilisation protocols, modern equipment and trained surgical teams, we provide an environment suited to both planned and urgent procedures. Before surgery, the team explains preparation, consent, expected recovery and post-operative care so patients and families feel informed at every stage.' },
+        { icon: 'fa-user-nurse', title: 'General Surgery', text: 'The general surgery department evaluates and treats common surgical conditions such as hernia, appendix, gallbladder disease, piles and soft-tissue conditions. Our surgeons assess each patient carefully and discuss whether medical management, minimally invasive surgery or conventional surgery is suitable. Recovery guidance, wound care and follow-up support are included as part of the treatment journey.' },
+        { icon: 'fa-notes-medical', title: 'Gastro Surgery & Digestive Care', text: 'Digestive disorders can affect nutrition, comfort and overall quality of life. Our gastro surgery services address surgical concerns related to the stomach, intestine, gallbladder, liver and related digestive organs. Based on clinical evaluation and diagnostic findings, the care team discusses treatment options and helps patients understand dietary precautions, procedure planning and recovery expectations.' },
+        { icon: 'fa-bone', title: 'Orthopedics & Trauma Care', text: 'Our orthopedics service provides assessment and treatment for bone, joint, spine and muscle-related problems. This includes fracture management, trauma care, joint pain evaluation, arthritis support, sports injuries and post-injury rehabilitation guidance. The team focuses on restoring mobility, reducing pain and helping patients return safely to daily activities with an individualised care plan.' },
+        { icon: 'fa-brain', title: 'Neurology & Neuro Care', text: 'Neurology services support patients with symptoms and conditions affecting the brain, spinal cord and nervous system. Concerns such as persistent headaches, dizziness, seizures, weakness, numbness, stroke-related issues and nerve pain need timely evaluation. Our team helps coordinate specialist consultation, necessary investigations and a structured treatment or referral plan based on the patient\'s needs.' },
+        { icon: 'fa-baby', title: 'NICU & Pediatric Support', text: 'Newborns and children require sensitive, specialised attention. Our NICU and pediatric support services focus on clinical observation, newborn care and coordination with families during a critical period. Parents are kept informed about the baby\'s status, feeding guidance, follow-up needs and the importance of continued care after discharge.' },
+        { icon: 'fa-droplet', title: 'Dialysis & Renal Support', text: 'Our dialysis unit provides a hygienic and supervised setting for patients requiring renal support. Each session is managed with attention to patient comfort, safety and medical monitoring. The team also guides families regarding scheduled care, fluid and dietary precautions, medication adherence and when to seek immediate medical assistance.' }
+    ];
+
+    // Doctors Data
+    const doctors = [
+        // { name: 'Dr. [Name Placeholder]', spec: 'General Physician', opd: 'Mon-Sat, 10 AM - 2 PM', icon: 'fa-user-doctor', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Orthopedic Surgeon', opd: 'Mon-Fri, 11 AM - 3 PM', icon: 'fa-bone', color: 'teal' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Neuro Specialist', opd: 'Tue-Sat, 12 PM - 4 PM', icon: 'fa-brain', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Gastro Surgeon', opd: 'Mon-Sat, 9 AM - 1 PM', icon: 'fa-notes-medical', color: 'teal' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'General Surgeon', opd: 'Mon-Fri, 2 PM - 6 PM', icon: 'fa-user-nurse', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Critical Care / ICU', opd: '24x7 On Call', icon: 'fa-bed-pulse', color: 'teal' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Pediatrician / NICU', opd: 'Mon-Sat, 10 AM - 1 PM', icon: 'fa-baby', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Nephrologist', opd: 'Wed & Sat, 11 AM - 2 PM', icon: 'fa-droplet', color: 'teal' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Anesthesiologist', opd: 'On Call for Surgeries', icon: 'fa-syringe', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Radiologist', opd: 'Mon-Sat, 9 AM - 5 PM', icon: 'fa-x-ray', color: 'teal' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Pathologist', opd: 'Mon-Sat, 8 AM - 4 PM', icon: 'fa-microscope', color: 'medical' },
+        // { name: 'Dr. [Name Placeholder]', spec: 'Cardiologist', opd: 'Tue-Sat, 11 AM - 3 PM', icon: 'fa-heart-pulse', color: 'teal' }
+    ];
+
+    // Gallery Images (20 Images)
+    const galleryImages = [
+        { src: '/img/img18.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img2.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img3.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img4.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img5.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img6.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img7.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img8.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img9.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img10.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img11.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img12.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img14.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img13.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img15.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img16.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img17.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img18.jpeg', title: 'Insaniyat India Hospital' },
+        { src: '/img/img19.jpeg', title: 'Insaniyat India Hospital' },
+        
+        { src: '/img/img23.jpg', title: 'Insaniyat India Hospital' },
+        
+        { src: '/img/img1.jpeg', title: 'Insaniyat India Hospital' },
+        
+        { src: '/img/img20.jpeg', title: 'Insaniyat India Hospital' },
+        
+        { src: '/img/img21.jpeg', title: 'Insaniyat India Hospital' },
+        
+        { src: '/img/img22.jpeg', title: 'Insaniyat India Hospital' },
+        
+    ];
+
+    // Render Doctor Cards
+    function doctorCard(d) {
+        const gradient = d.color === 'teal' ? 'from-teal to-emerald-500' : 'from-medical to-medicaldark';
+        const request = encodeURIComponent(`Hello Insaniyat India Hospital, I would like to book an appointment with ${d.spec}. Please contact me with available timings.`);
+        return `
+        <div class="bg-white border-2 border-slate-100 rounded-3xl overflow-hidden card-hover group">
+            <div class="h-44 bg-gradient-to-br ${gradient} flex justify-center items-center relative text-white">
+                <div class="w-24 h-24 bg-white/15 border-4 border-white/30 rounded-full flex justify-center items-center text-4xl group-hover:scale-110 transition-transform">
+                    <i class="fa-solid ${d.icon}"></i>
+                </div>
+                <span class="absolute top-4 right-4 bg-white/20 backdrop-blur text-xs px-3 py-1.5 rounded-full font-medium flex items-center gap-1"><i class="fa-solid fa-circle text-green-300 text-[6px]"></i> Available</span>
+            </div>
+            <div class="p-6 text-center">
+                <h4 class="font-bold text-navyink text-lg">${d.name}</h4>
+                <p class="text-teal font-semibold text-sm mt-1">${d.spec}</p>
+                <p class="text-xs text-slate-400 mt-3 flex items-center justify-center gap-1"><i class="fa-regular fa-clock"></i>${d.opd}</p>
+                <a target="_blank" href="https://wa.me/${whatsappNumber}?text=${request}" class="block mt-5 bg-slate-50 hover:bg-medical hover:text-white text-navyink font-bold py-3 rounded-xl transition text-sm border-2 border-slate-100 hover:border-medical">
+                    <i class="fa-brands fa-whatsapp mr-1"></i> Book Appointment
+                </a>
+            </div>
+        </div>`;
+    }
+
+    // Render Gallery
+    function renderGallery() {
+        const grid = document.getElementById('galleryGrid');
+        grid.innerHTML = galleryImages.map((img, i) => `
+            <div class="gallery-item rounded-2xl overflow-hidden ${i % 4 === 0 ? 'h-56 md:h-64' : 'h-48'} relative group cursor-pointer ${i === 0 ? 'md:col-span-2 md:row-span-2 md:h-auto' : ''}" onclick="openLightbox('${img.src}')">
+                <img src="${img.src}" alt="${img.title}" class="w-full h-full object-cover" loading="lazy">
+                <div class="absolute inset-0 bg-gradient-to-t from-navyink/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-all duration-300 flex items-end p-4">
+                    <div>
+                        <p class="text-white font-bold text-sm">${img.title}</p>
+                        <p class="text-white/60 text-xs mt-1"><i class="fa-solid fa-expand mr-1"></i> Click to view</p>
+                    </div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    function openLightbox(src) {
+        document.getElementById('lightboxImg').src = src;
+        document.getElementById('lightbox').classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+        document.getElementById('lightbox').classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    // Render Home Services
+    document.getElementById('homeServices').innerHTML = services.slice(0, 6).map((service, index) => `
+        <div class="border-2 border-slate-100 rounded-2xl p-7 bg-white card-hover relative overflow-hidden">
+            <div class="ribbon">0${index + 1}</div>
+            <div class="w-14 h-14 rounded-2xl ${index % 2 ? 'bg-teal/10 text-teal' : 'bg-medical/10 text-medical'} flex justify-center items-center text-2xl mb-5">
+                <i class="fa-solid ${service.icon}"></i>
+            </div>
+            <h4 class="font-bold text-lg text-navyink">${service.title}</h4>
+            <p class="text-sm leading-relaxed text-slate-500 mt-3">${service.text.substring(0, 140)}...</p>
+        </div>
+    `).join('');
+
+    // Render Home Doctors
+    document.getElementById('homeDoctors').innerHTML = doctors.slice(0, 4).map(doctorCard).join('');
+
+    // Render All Doctors
+    document.getElementById('allDoctors').innerHTML = doctors.map(doctorCard).join('');
+
+    // Render Detailed Service List
+    document.getElementById('serviceList').innerHTML = services.map((service, index) => {
+        const request = encodeURIComponent(`Hello Insaniyat India Hospital, I would like more information or an appointment for ${service.title}. Please contact me.`);
+        const isEven = index % 2 === 0;
+        return `
+        <div class="bg-white border-2 border-slate-100 rounded-3xl p-8 md:p-10 card-hover flex flex-col md:flex-row gap-8 items-start ${isEven ? '' : 'md:flex-row-reverse'}">
+            <div class="shrink-0">
+                <div class="w-20 h-20 rounded-3xl ${isEven ? 'bg-gradient-to-br from-medical to-medicaldark' : 'bg-gradient-to-br from-teal to-tealdark'} text-white flex justify-center items-center text-3xl shadow-lg">
+                    <i class="fa-solid ${service.icon}"></i>
+                </div>
+            </div>
+            <div class="flex-1">
+                <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span class="text-sm font-bold text-teal bg-softteal px-3 py-1 rounded-full">0${index + 1}</span>
+                    <h4 class="font-bold text-2xl text-navyink">${service.title}</h4>
+                </div>
+                <p class="text-slate-600 leading-relaxed text-lg">${service.text}</p>
+                <a target="_blank" href="https://wa.me/${whatsappNumber}?text=${request}" class="inline-flex mt-6 items-center gap-2 ${isEven ? 'btn-primary' : 'btn-teal'} text-white px-6 py-3 rounded-xl font-bold text-sm">
+                    <i class="fa-brands fa-whatsapp"></i> Inquire / Book Appointment
+                </a>
+            </div>
+        </div>`;
+    }).join('');
+
+    // Initialize Gallery
+    renderGallery();
+
+    // Smooth Counter Animation for Stats
+    const counters = document.querySelectorAll('.counter-num');
+    counters.forEach(counter => {
+        const target = +counter.getAttribute('data-target');
+        if (!target || isNaN(target)) return;
+        let current = 0;
+        const increment = target / 40;
+        const update = () => {
+            current += increment;
+            if (current < target) {
+                counter.innerText = Math.ceil(current) + '+';
+                setTimeout(update, 30);
+            } else {
+                counter.innerText = target + '+';
+            }
+        };
+        update();
+    });
+</script>
+
+
+</body>
+</html>
